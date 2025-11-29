@@ -1,0 +1,6 @@
+@CinemaProject.APIV9_HostAddress = http://localhost:5024
+
+GET {{CinemaProject.APIV9_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
